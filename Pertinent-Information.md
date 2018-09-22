@@ -60,7 +60,9 @@ Because it's retractable, Beachbot's rake can create multiple lines, not just on
 Beachbot's cute turtle design also serves a functional purpose: It's completely sealed to stop any sand from getting into its inner workings.
 In addition to Beachbot itself, the team had to come up with software that could take an image and transform it into a motion path that Beachbot could execute.TheBeachbot's creations show almost no trace of the robot's three wheels alongside its rake patterns.
 The Beachbot can create rake of multiple lines.[2]
- 
+
+![download 2](https://user-images.githubusercontent.com/42493794/45912416-809fb480-be3e-11e8-8f9d-21309c85154a.jpg)
+
 Figure 5 : The finished work of Beachbot.
 
 
