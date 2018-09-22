@@ -11,12 +11,12 @@ Here are collections of few robots whose working and mechanism will clearly play
 
 ## 1.	Ivan Miranda’s 3D printing sand art robot.
 Ivan Miranda “hyperactive YouTuber and creator” from Spain has successfully invented a robot which is able to perform the task of making sand art and printing messages on sand
- ![](![maxresdefault](https://user-images.githubusercontent.com/42493794/45912184-03bf0b80-be3b-11e8-8ebe-db48b2e59724.jpg) 
+ ![maxresdefault](https://user-images.githubusercontent.com/42493794/45912184-03bf0b80-be3b-11e8-8ebe-db48b2e59724.jpg) 
 Figure 1 : The finished work of Miranad's robot.
 
 The robot itself an invention of Miranda’s is structurally a 3D printing machine which works by rolling across the beach and making a series of dashes in the sand. A mechanical unit  supported by what appears to be a conveyer belt (refer image 2) slides across the main metal bar and when it gets to the spot where it needs to draw, a "pointer" or "stick" drops down and makes a stripe in the sand. The rail itself moves too, covering both X and Y axes. Art is made by the line-making module as a flipper moves down, digging into the sand, creating line after line, column after column. This way it builds up the letters of a pre-supplied message. Now this pre supplied message is fed into the system with the help of computer.
 
- ![](![download](https://user-images.githubusercontent.com/42493794/45912228-792adc00-be3b-11e8-8aa1-4cc510ce9352.jpg) 
+![download](https://user-images.githubusercontent.com/42493794/45912228-792adc00-be3b-11e8-8aa1-4cc510ce9352.jpg)
 
 Figure 2 : A closer look at the mechanical part of the robot.
  
@@ -26,6 +26,8 @@ Figure 3 : A sketch explaining the working of a conveyer belt.
 We hope in making a machine which completes its task in a given stipulated time and does efficiently without any errors.
 
 ## 2.	 The beachbot
+
+![download 1](https://user-images.githubusercontent.com/42493794/45912335-497cd380-be3d-11e8-911f-1046fa31f3d7.jpg)
 
 Figure 4 : Picture of the beachbot.
 
