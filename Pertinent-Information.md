@@ -19,8 +19,6 @@ The robot itself an invention of Miranda’s is structurally a 3D printing machi
 ![download](https://user-images.githubusercontent.com/42493794/45912228-792adc00-be3b-11e8-8aa1-4cc510ce9352.jpg)
 
 Figure 2 : A closer look at the mechanical part of the robot.
- 
-Figure 3 : A sketch explaining the working of a conveyer belt.
 
  However it does have some limitations as it takes a lot of time in completing its said task. The engineer himself mentions it in his video blog and even you can observe the sun changing its colours throughout the video. Another one of the limitations involved is that it can do its work only on a beach with low tides and ample of free space.[1]
 We hope in making a machine which completes its task in a given stipulated time and does efficiently without any errors.
@@ -67,10 +65,10 @@ Figure 5 : The finished work of Beachbot.
 
 
 ## 3.Robot Zen Garden
- 
+
+![download 3](https://user-images.githubusercontent.com/42493794/45912984-2c013700-be48-11e8-9dac-300ff299c864.jpg)
+
 Figure 6 : Picture of robot in process of doing the art.
- 
-Figure 7 : The outlook of 4 cable sand drawing robot.
 
 The robot is zen garden is a cable driven sand water. It is a drawing machine that can run all day without any kind of user intervention. This model was prepared by David Bynoe in 2014 which was his second invention in any of the science centre
 
@@ -82,27 +80,15 @@ It is running of a full desktop computer Mini ITX which has a size of a bread bo
 The motors used here are blow loose which are kind of cheap and cheerful.
 The entire machine run on machine aluminium and run on pulleys that are custom machined as well. All the motor brackets are made with a Calgary protospacer and also a 1800 pound CNC mill which makes the machine work more nicely ever.[3]
  
-Figure 8 : The pulleys
- 
-Figure 9 : The pulleys.
-
-
-
- 
-Figure 10 : The model before construction.
-
-
- 
-Figure 11 : the testing of machines’ and motors.
- 
-Figure 12 : The thread writing machine.
-
 ## 4. Sisyphus the kinetic art table:
 
 In this robotic device, the basic principle involves  a magnet  which controls the steel ball and draws patterns in the sand.
- 
+
+![download 4](https://user-images.githubusercontent.com/42493794/45913069-b4cca280-be49-11e8-845e-95795d200c7b.jpg)
+
 Figure 13 : A design being formed.
-But how does this actually work 
+
+but how does this actually work.
 
 Technically the device is almost an upside down 3-d printer with no z axis.
 
@@ -110,24 +96,19 @@ Under the table is a two motored robot (“The sibot”) that moves a magnet whi
 
 A micro controller which plays a set of path files.
  
-Figure 14 : A component of the bot.
+
 
 By studying the above photograph we know that the  motion controller  pioneer shapiro has rigged up the underside of the table  with a clever propeller like  mechanical arm which is a part of the sisbot.
 
 Expands and contracts along its axis. By  rotating,, it can gain a full 360 sweep beneath the tables surface. Unseen magnets embedded within the arm ,on either side of the center poece ,control the balls motion once the patterns are designed ,the programming and the ptepper motors take care of the rest.
  
-Figure 15 : The arm working on peice.
 
 The above module also works in a similar fashion but instead of a ball the process of designing is done by a automated pointer.
 
  
 Figure 16 : The inside of the microprocessor.
 
-We can also design using our mobile devices and an app can be made to run this process just as shown in the.
- 
-Figure 17 : The app.
- 
-Figure 18 : The base of the machine.
+We can also design using our mobile devices and an app can be made to run this process just as shown in the
 
 This is the base from which the ball will be controlled.[4]
 
